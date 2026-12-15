@@ -101,6 +101,19 @@ h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin-bottom:8px}
 .contact-cards a{display:block;text-decoration:none;color:var(--txt)}
 footer{padding:34px 6vw;text-align:center;color:var(--dim);font-size:.82rem;border-top:1px solid var(--line)}
 footer b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.jz-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.jz-tab{cursor:pointer;background:var(--panel);border:1px solid rgba(255,255,255,.08);color:#cdd3ff;padding:8px 14px;border-radius:999px;font:inherit;font-size:.85rem;transition:.2s}
+.jz-tab:hover{border-color:#7c6cff}
+.jz-tab.active{background:linear-gradient(90deg,#5b4bff,#a34bff);color:#fff;border-color:transparent}
+.jz-panel{display:none}
+.jz-panel.active{display:block}
+.jz-gallery img#jz-main{width:100%;border-radius:14px;display:block}
+.jz-thumbs{display:flex;gap:10px;margin-top:10px}
+.jz-thumbs img{width:30%;border-radius:10px;opacity:.5;cursor:pointer;border:2px solid transparent;transition:.2s}
+.jz-thumbs img.on{opacity:1;border-color:#8a7bff}
+.card h3 a{color:inherit;text-decoration:none;border-bottom:1px dashed rgba(255,255,255,.25)}
+.card h3 a:hover{color:#a89bff}
+@media(max-width:760px){.jz-tab{font-size:.78rem;padding:7px 11px}}
 </style>
 
 <style>
@@ -160,9 +173,9 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 </nav>
 <header class="hero" id="top">
 <div class="hero-inner">
-<div class="badge">● OPEN TO 2027 NEW-GRAD ROLES</div>
+<div class="badge">● OPEN TO ALL KINDS OF ROLES</div>
 <h1>Hi, I'm <span class="grad">Anisha Sah</span>.<br>I turn data into <span id="typed"></span></h1>
-<p class="sub">Software engineer turned data &amp; analytics builder. Two years shipping core banking at Oracle, now finishing my M.S. in Business Analytics at the University of Washington. I like the messy middle where ML, engineering and business decisions meet.</p>
+<p class="sub">Software engineer turned data &amp; analytics builder. Two years shipping core banking at Oracle, now finishing my M.S. in Business Analytics at the University of Washington Seattle, Foster School of Business. I like the messy middle where ML, engineering and business decisions meet.</p>
 <div class="cta-row">
 <a class="btn primary" href="mailto:anishasah02@gmail.com">Get in touch</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/anisha-sah-b5a823224" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -208,18 +221,33 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 </div>
 <a class="btn primary" href="https://jobzilla-msba.vercel.app/" target="_blank" rel="noopener">Try it live ↗</a>
 </div>
-<div class="shots">
-<img src="images/jz-hero.jpg" alt="Jobzilla match card showing a score of 84 with the reasons behind it" loading="lazy">
-<img src="images/jz-labels.jpg" alt="Jobzilla stat strip where every number is labeled verified, estimate or AI insight" loading="lazy">
-<img src="images/jz-sponsor.jpg" alt="Jobzilla sponsorship check quoting the exact posting sentence next to USCIS H-1B filings" loading="lazy">
+<div class="jz-gallery">
+<img id="jz-main" src="images/jz-hero.jpg" alt="Jobzilla match card showing a score of 84 with the reasons behind it">
+<div class="jz-thumbs">
+<img src="images/jz-hero.jpg" data-full="images/jz-hero.jpg" data-alt="Jobzilla match card showing a score of 84 with the reasons behind it" class="on" alt="Match card thumbnail">
+<img src="images/jz-labels.jpg" data-full="images/jz-labels.jpg" data-alt="Jobzilla stat strip where every number is labeled verified, estimate or AI insight" alt="Labels thumbnail">
+<img src="images/jz-sponsor.jpg" data-full="images/jz-sponsor.jpg" data-alt="Jobzilla sponsorship check quoting the exact posting sentence next to USCIS H-1B filings" alt="Sponsorship thumbnail">
+</div></div>
+
+<div class="jz-tabs">
+<button class="jz-tab active" data-p="p1">The problem</button>
+<button class="jz-tab" data-p="p2">What I built</button>
+<button class="jz-tab" data-p="p3">Design &amp; the bug</button>
+<button class="jz-tab" data-p="p4">How I tested it</button>
+<button class="jz-tab" data-p="p5">Stack &amp; next</button>
 </div>
-<p class="case-block"><b>The problem.</b> International students on OPT don't have room for wasted applications. In one of my tests, a made-up marketing-analytics student looked at 120 real postings and only 7 were worth applying to. The rest were too senior, closed to her visa, the wrong role, or the wrong city.</p>
-<p class="case-block"><b>What I built.</b> A web app that reads live analytics jobs from employers' own boards (Greenhouse, Lever, Ashby), scores each one out of 100 with the reasons written out, quotes the sponsorship sentence from the posting, and shows the employer's H-1B history from USCIS data. As of December 14: <b>6,674 live roles across 266 employers</b>, with H-1B records for <b>113,993 employers</b>. There is also Ask Jobzilla, a research agent that picks from 16 tools over the app's database to answer questions like "which sponsors hire in WA?"</p>
-<p class="case-block"><b>The design choice I like most.</b> Plain rules handle the hard facts — visa wording, clearance, years required — and the model only handles meaning. It can lower a score but never raise one; if it fails, the page just shows the rules result. Every number on the page is labeled verified, estimate, or AI insight, so a fact is never mixed up with a guess.</p>
+<div class="jz-panel active" id="p1"><p class="case-block"><b>The problem.</b> International students on OPT don't have room for wasted applications. In one of my tests, a made-up marketing-analytics student looked at 120 real postings and only 7 were worth applying to. The rest were too senior, closed to her visa, the wrong role, or the wrong city.</p>
+</div>
+<div class="jz-panel" id="p2"><p class="case-block"><b>What I built.</b> A web app that reads live analytics jobs from employers' own boards (Greenhouse, Lever, Ashby), scores each one out of 100 with the reasons written out, quotes the sponsorship sentence from the posting, and shows the employer's H-1B history from USCIS data. As of December 14: <b>6,674 live roles across 266 employers</b>, with H-1B records for <b>113,993 employers</b>. There is also Ask Jobzilla, a research agent that picks from 16 tools over the app's database to answer questions like "which sponsors hire in WA?"</p>
+</div>
+<div class="jz-panel" id="p3"><p class="case-block"><b>The design choice I like most.</b> Plain rules handle the hard facts — visa wording, clearance, years required — and the model only handles meaning. It can lower a score but never raise one; if it fails, the page just shows the rules result. Every number on the page is labeled verified, estimate, or AI insight, so a fact is never mixed up with a guess.</p>
 <p class="case-block"><b>A bug that taught me something.</b> A 7-year test student was seeing Director roles as strong matches, because "Director" set the level but the 10+ years in the posting was never compared with her experience. We fixed it so years asked always beat the title, added a test, and re-ran all 5,451 stored postings: good or strong matches for that student dropped from 115 to 3.</p>
-<p class="case-block"><b>How I tested it.</b> I froze the code, saved each system's top picks before any labels existed, then had independent readers label the 120 postings. Plain rules kept the top 5 safe but missed all 7 good roles; a single prompt to an AI model found some good roles but put roles needing 5+ years in its top 5 every run. That's why it ended up as a hybrid. One synthetic student, so it's a signal rather than proof.</p>
-<p class="case-block"><b>Built with.</b> Next.js, React, TypeScript, Tailwind, Turso (libSQL) with Drizzle, Vercel, and the Anthropic API with zod-validated outputs. Hosting is on free tiers and the AI is capped at $20 a month.</p>
+</div>
+<div class="jz-panel" id="p4"><p class="case-block"><b>How I tested it.</b> I froze the code, saved each system's top picks before any labels existed, then had independent readers label the 120 postings. Plain rules kept the top 5 safe but missed all 7 good roles; a single prompt to an AI model found some good roles but put roles needing 5+ years in its top 5 every run. That's why it ended up as a hybrid. One synthetic student, so it's a signal rather than proof.</p>
+</div>
+<div class="jz-panel" id="p5"><p class="case-block"><b>Built with.</b> Next.js, React, TypeScript, Tailwind, Turso (libSQL) with Drizzle, Vercel, and the Anthropic API with zod-validated outputs. Hosting is on free tiers and the AI is capped at $20 a month.</p>
 <p class="case-block"><b>What I'd do next.</b> Employers on Workday boards (Amazon, Microsoft) aren't covered yet. The next step is letting the model rank only inside the rules' safe set, then testing on a fresh student profile.</p>
+</div>
 <div class="chips"><span>Job matching</span><span>USCIS H-1B data</span><span>Greenhouse · Lever · Ashby</span><span>Research agent</span></div>
 </article>
 </section>
@@ -249,6 +277,28 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 <p>Real-time options chain web app in React, Node.js and Socket.io streaming live market data over TCP/IP for stocks, indices and commodities. Black-Scholes implied volatility for pricing and risk, interactive filtering, ITM/OTM highlighting.</p>
 <div class="chips"><span>React</span><span>Node.js</span><span>Socket.io</span><span>Black-Scholes</span></div>
 </article>
+<article class="card">
+<div class="card-head">
+<span class="mono-badge">LS</span>
+<div>
+<h3><a href="https://github.com/Ukd1796/learner-space" target="_blank" rel="noopener">Learner's Space</a> — e-learning platform</h3>
+<p class="meta">Full-stack web app</p>
+</div>
+</div>
+<p>An e-learning and online class management system where teachers and students collaborate in real time on assignments, projects and grades, with JWT-secured logins for both sides.</p>
+<div class="chips"><span>React</span><span>Redux</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Firebase</span><span>JWT</span><span>Material UI</span></div>
+</article>
+<article class="card">
+<div class="card-head">
+<span class="mono-badge">CM</span>
+<div>
+<h3><a href="https://github.com/shravaniguchhait17/Cropmate" target="_blank" rel="noopener">Cropmate</a> — crop &amp; fertilizer recommendation</h3>
+<p class="meta">ML web app</p>
+</div>
+</div>
+<p>A Flask web app that recommends crops and fertilizers from trained ML models on crop and fertilizer datasets, with weather, pest advisory, market-price pages and login flows behind them.</p>
+<div class="chips"><span>Python</span><span>Flask</span><span>Machine learning</span><span>Pandas</span></div>
+</article>
 <article class="card slim">
 <h3>Rialto — Personalised Banking System</h3>
 <p>A banking prototype that maps where each customer sits in their journey, surfaces the right product, and feeds it into ML models for next-best-action predictions.</p>
@@ -268,7 +318,7 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 <section id="edu" class="reveal">
 <div class="kicker">05 · Education &amp; awards</div>
 <h2>Credentials</h2>
-<div class="edu-line"><b>M.S. Business Analytics — University of Washington</b> <span>· 2026–2027 · Seattle, WA · GPA 3.63/4 · ML &amp; AI, Data Management &amp; SQL, Customer Analytics, Probability &amp; Statistics, Supply Chain, Competitive Strategy</span></div>
+<div class="edu-line"><b>M.S. Business Analytics — University of Washington Seattle, Foster School of Business</b> <span>· 2026–2027 · Seattle, WA · GPA 3.63/4 · ML &amp; AI, Data Management &amp; SQL, Customer Analytics, Probability &amp; Statistics, Supply Chain, Competitive Strategy</span></div>
 <div class="edu-line"><b>B.Tech Computer Engineering, Honors in Data Science — K.J. Somaiya</b> <span>· 2020–2024 · Mumbai, India · GPA 9.3/10 · AI, Data Science, Reinforcement Learning, DSA, Cloud Computing, Software Engineering</span></div>
 <div class="edu-line"><b>Certifications</b> <span>· Azure Fundamentals (AZ-900) · Databricks GenAI Fundamentals · OCI Generative AI Certified · UIUC Business Analytics ×2</span></div>
 <div class="edu-line"><b>Awards</b> <span>· Edelweiss Global Markets Hackathon, 3rd place · NSTSE national 2nd rank (school) · Top-100 in Science, Maths and Cyber Olympiads</span></div>
@@ -277,7 +327,7 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 <section id="contact" class="reveal">
 <div class="kicker">06 · Contact</div>
 <h2>Let's build something</h2>
-<p class="lead">Recruiting for a 2027 new-grad role, or just want to talk data and banking tech? My inbox is open.</p>
+<p class="lead">Recruiting for data, ML, engineering or analytics roles, or just want to talk data and banking tech? My inbox is open.</p>
 <div class="contact-grid">
 <a class="contact-item" href="mailto:anishasah02@gmail.com"><span>Email</span><b>anishasah02@gmail.com</b></a>
 <a class="contact-item" href="https://www.linkedin.com/in/anisha-sah-b5a823224" target="_blank" rel="noopener"><span>LinkedIn</span><b>in/anisha-sah</b></a>
@@ -316,5 +366,18 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 const secs=document.querySelectorAll('section,header.hero');
 addEventListener('scroll',()=>{let cur='top';secs.forEach(s=>{if(scrollY>=s.offsetTop-140)cur=s.id});document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur))});
 </script>
-</body>
+<script>
+document.querySelectorAll('.jz-tab').forEach(function(t){t.addEventListener('click',function(){
+var card=t.closest('.card.jz');
+card.querySelectorAll('.jz-tab').forEach(function(x){x.classList.remove('active')});
+t.classList.add('active');
+card.querySelectorAll('.jz-panel').forEach(function(p){p.classList.toggle('active',p.id===t.dataset.p)});
+});});
+var jm=document.getElementById('jz-main');
+document.querySelectorAll('.jz-thumbs img').forEach(function(th){th.addEventListener('click',function(){
+jm.src=th.dataset.full;jm.alt=th.dataset.alt||th.alt;
+document.querySelectorAll('.jz-thumbs img').forEach(function(x){x.classList.remove('on')});
+th.classList.add('on');
+});});
+</script></body>
 </html>
