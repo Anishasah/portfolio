@@ -174,31 +174,7 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 <section id="work" class="reveal">
 <div class="kicker">01 · Featured work</div>
 <h2>The two things I'd walk a recruiter through</h2>
-<p class="lead">My master's capstone, live in production, and the two years of core banking behind it.</p>
-
-<article class="card jz">
-<div class="card-head">
-<span class="mono-badge">JZ</span>
-<div>
-<h3>Jobzilla — career intelligence for international MSBA students</h3>
-<p class="meta">Team of five · my master's capstone at UW Foster</p>
-</div>
-<a class="btn primary" href="https://jobzilla-msba.vercel.app/" target="_blank" rel="noopener">Try it live ↗</a>
-</div>
-<div class="shots">
-<img src="images/jz-hero.jpg" alt="Jobzilla match card showing a score of 84 with the reasons behind it" loading="lazy">
-<img src="images/jz-labels.jpg" alt="Jobzilla stat strip where every number is labeled verified, estimate or AI insight" loading="lazy">
-<img src="images/jz-sponsor.jpg" alt="Jobzilla sponsorship check quoting the exact posting sentence next to USCIS H-1B filings" loading="lazy">
-</div>
-<p class="case-block"><b>The problem.</b> International students on OPT don't have room for wasted applications. In one of our tests, a made-up marketing-analytics student looked at 120 real postings and only 7 were worth applying to. The rest were too senior, closed to her visa, the wrong role, or the wrong city.</p>
-<p class="case-block"><b>What we built.</b> A web app that reads live analytics jobs from employers' own boards (Greenhouse, Lever, Ashby), scores each one out of 100 with the reasons written out, quotes the sponsorship sentence from the posting, and shows the employer's H-1B history from USCIS data. As of December 14: <b>6,674 live roles across 266 employers</b>, with H-1B records for <b>113,993 employers</b>. There is also Ask Jobzilla, a research agent that picks from 16 tools over our database to answer questions like "which sponsors hire in WA?"</p>
-<p class="case-block"><b>The design choice I like most.</b> Plain rules handle the hard facts — visa wording, clearance, years required — and the model only handles meaning. It can lower a score but never raise one; if it fails, the page just shows the rules result. Every number on the page is labeled verified, estimate, or AI insight, so a fact is never mixed up with a guess.</p>
-<p class="case-block"><b>A bug that taught me something.</b> A 7-year test student was seeing Director roles as strong matches, because "Director" set the level but the 10+ years in the posting was never compared with her experience. We fixed it so years asked always beat the title, added a test, and re-ran all 5,451 stored postings: good or strong matches for that student dropped from 115 to 3.</p>
-<p class="case-block"><b>How we tested it.</b> We froze the code, saved each system's top picks before any labels existed, then had independent readers label the 120 postings. Plain rules kept the top 5 safe but missed all 7 good roles; a single prompt to an AI model found some good roles but put roles needing 5+ years in its top 5 every run. That's why it ended up as a hybrid. One synthetic student, so it's a signal rather than proof.</p>
-<p class="case-block"><b>Built with.</b> Next.js, React, TypeScript, Tailwind, Turso (libSQL) with Drizzle, Vercel, and the Anthropic API with zod-validated outputs. Hosting is on free tiers and the AI is capped at $20 a month.</p>
-<p class="case-block"><b>What I'd do next.</b> Employers on Workday boards (Amazon, Microsoft) aren't covered yet. The next step is letting the model rank only inside the rules' safe set, then testing on a fresh student profile.</p>
-<div class="chips"><span>Job matching</span><span>USCIS H-1B data</span><span>Greenhouse · Lever · Ashby</span><span>Research agent</span></div>
-</article>
+<p class="lead">Two years of core banking at Oracle, and the personal project I built and shipped from UW Foster.</p>
 
 <article class="card oracle">
 <div class="card-head">
@@ -216,11 +192,35 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 <li>Shipped <b>20+ enhancements</b> and fixes across the modules and cut recurring issues by 20%.</li>
 </ul>
 <div class="statgrid">
-<div class="stat"><b data-count="2" data-suffix="+">2+</b><span>yrs at Oracle</span></div>
+<div class="stat"><b data-count="2" data-suffix="">2</b><span>yrs at Oracle</span></div>
 <div class="stat"><b data-count="20" data-suffix="+">20+</b><span>features shipped</span></div>
 <div class="stat"><b data-count="25" data-suffix="%">25%</b><span>faster transactions</span></div>
 <div class="stat"><b data-count="70" data-suffix="%">70%</b><span>less setup effort</span></div>
 </div>
+</article>
+
+<article class="card jz">
+<div class="card-head">
+<span class="mono-badge">JZ</span>
+<div>
+<h3>Jobzilla — career intelligence for international MSBA students</h3>
+<p class="meta">Personal project · built at UW Foster</p>
+</div>
+<a class="btn primary" href="https://jobzilla-msba.vercel.app/" target="_blank" rel="noopener">Try it live ↗</a>
+</div>
+<div class="shots">
+<img src="images/jz-hero.jpg" alt="Jobzilla match card showing a score of 84 with the reasons behind it" loading="lazy">
+<img src="images/jz-labels.jpg" alt="Jobzilla stat strip where every number is labeled verified, estimate or AI insight" loading="lazy">
+<img src="images/jz-sponsor.jpg" alt="Jobzilla sponsorship check quoting the exact posting sentence next to USCIS H-1B filings" loading="lazy">
+</div>
+<p class="case-block"><b>The problem.</b> International students on OPT don't have room for wasted applications. In one of my tests, a made-up marketing-analytics student looked at 120 real postings and only 7 were worth applying to. The rest were too senior, closed to her visa, the wrong role, or the wrong city.</p>
+<p class="case-block"><b>What I built.</b> A web app that reads live analytics jobs from employers' own boards (Greenhouse, Lever, Ashby), scores each one out of 100 with the reasons written out, quotes the sponsorship sentence from the posting, and shows the employer's H-1B history from USCIS data. As of December 14: <b>6,674 live roles across 266 employers</b>, with H-1B records for <b>113,993 employers</b>. There is also Ask Jobzilla, a research agent that picks from 16 tools over the app's database to answer questions like "which sponsors hire in WA?"</p>
+<p class="case-block"><b>The design choice I like most.</b> Plain rules handle the hard facts — visa wording, clearance, years required — and the model only handles meaning. It can lower a score but never raise one; if it fails, the page just shows the rules result. Every number on the page is labeled verified, estimate, or AI insight, so a fact is never mixed up with a guess.</p>
+<p class="case-block"><b>A bug that taught me something.</b> A 7-year test student was seeing Director roles as strong matches, because "Director" set the level but the 10+ years in the posting was never compared with her experience. We fixed it so years asked always beat the title, added a test, and re-ran all 5,451 stored postings: good or strong matches for that student dropped from 115 to 3.</p>
+<p class="case-block"><b>How I tested it.</b> I froze the code, saved each system's top picks before any labels existed, then had independent readers label the 120 postings. Plain rules kept the top 5 safe but missed all 7 good roles; a single prompt to an AI model found some good roles but put roles needing 5+ years in its top 5 every run. That's why it ended up as a hybrid. One synthetic student, so it's a signal rather than proof.</p>
+<p class="case-block"><b>Built with.</b> Next.js, React, TypeScript, Tailwind, Turso (libSQL) with Drizzle, Vercel, and the Anthropic API with zod-validated outputs. Hosting is on free tiers and the AI is capped at $20 a month.</p>
+<p class="case-block"><b>What I'd do next.</b> Employers on Workday boards (Amazon, Microsoft) aren't covered yet. The next step is letting the model rank only inside the rules' safe set, then testing on a fresh student profile.</p>
+<div class="chips"><span>Job matching</span><span>USCIS H-1B data</span><span>Greenhouse · Lever · Ashby</span><span>Research agent</span></div>
 </article>
 </section>
 
@@ -228,10 +228,10 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 <div class="kicker">02 · Experience</div>
 <h2>Where I've been</h2>
 <div class="tl">
-<div class="tl-row"><div class="tl-when"><b>Oracle</b>Jun 2024 – May 2026 · Mumbai</div><div>Software Engineer on the Oracle Banking Platform — featured above. The short version: transactions 25% faster, 20+ features shipped, led the VS Code migration.</div></div>
-<div class="tl-row"><div class="tl-when"><b>BDB.ai</b>Jan 2024 – Apr 2024 · Bangalore</div><div>Data Science Intern. Built a dashboard platform for a US healthcare client integrating 10,000+ records for financial reporting; regression and time-series forecasting for revenue, expenses and cash flow, deployed into production ETL pipelines.</div></div>
-<div class="tl-row"><div class="tl-when"><b>IIM Ahmedabad</b>Jun 2023 – Jul 2023 · Mumbai</div><div>Machine Learning Research Intern. Multimodal video analytics on 5,000+ videos and 100,000+ metadata records via the YouTube API: sentiment analysis, feature extraction and statistical insights that fed content-strategy recommendations.</div></div>
-<div class="tl-row"><div class="tl-when"><b>Reliance Jio</b>Jun 2022 – Aug 2022 · Mumbai</div><div>Data Analyst. Real-time facial recognition system (Python, OpenCV, CNNs, DeepFace) at 92%+ accuracy over 10,000+ samples for identity verification and fraud detection; SIM-fraud pattern analysis across 50,000+ records.</div></div>
+<div class="tl-row"><div class="tl-when"><b>Oracle</b>Jun 2024 – May 2026 · Mumbai</div><div>Software Engineer on the Oracle Banking Platform, shipping Java business logic, APIs and test automation for a leading Australian bank. Transactions 25% faster, coverage up 30%, production-escaping defects down 40%, and led the Eclipse to VS Code migration. Full story in the featured card above.</div></div>
+<div class="tl-row"><div class="tl-when"><b>BDB.ai</b>Jan 2024 – Apr 2024 · Bangalore</div><div>Data Science Intern. Developed a dashboard platform for AccessHealth, a US healthcare client, integrating 10,000+ healthcare records for financial reporting and data-driven decisions. Built regression and time-series forecasting models for revenue, expenses and cash flow, evaluated them against industry metrics, and deployed the predictive workflows into production data pipelines with ETL best practices.</div></div>
+<div class="tl-row"><div class="tl-when"><b>IIM Ahmedabad</b>Jun 2023 – Jul 2023 · Mumbai</div><div>Machine Learning Research Intern. Researched multimodal video analytics across 5,000+ YouTube videos, studying what drives content helpfulness and engagement. Used the YouTube API to collect and process 100,000+ metadata records (sentiment analysis, feature extraction, preprocessing on large unstructured datasets), then evaluated 20+ video features and presented findings that informed content-strategy recommendations.</div></div>
+<div class="tl-row"><div class="tl-when"><b>Reliance Jio</b>Jun 2022 – Aug 2022 · Mumbai</div><div>Data Analyst. Built a real-time facial recognition system (Python, OpenCV, CNNs, DeepFace) reaching 92%+ accuracy over 10,000+ samples for identity verification and fraud detection. Ran SIM-fraud pattern analysis across 50,000+ records, correlating 5+ data sources for real-time anomaly detection.</div></div>
 </div>
 </section>
 
@@ -259,9 +259,10 @@ footer b{background:var(--grad);-webkit-background-clip:text;background-clip:tex
 <section id="skills" class="reveal">
 <div class="kicker">04 · Skills</div>
 <h2>The toolbox</h2>
-<div class="skillline"><span class="lbl">Languages &amp; tools</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">NoSQL</span><span class="chip">Git</span><span class="chip">Jira</span><span class="chip">Jenkins</span><span class="chip">Tableau</span><span class="chip">Jupyter</span><span class="chip">Excel</span></div>
-<div class="skillline"><span class="lbl">ML &amp; data</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip">Hugging Face</span><span class="chip">OpenCV</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span></div>
-<div class="skillline"><span class="lbl">Focus areas</span><span class="chip">ML &amp; deep learning</span><span class="chip">Generative AI · RAG</span><span class="chip">NLP · LLMs</span><span class="chip">Predictive modeling</span><span class="chip">SDLC</span><span class="chip">AI-assisted workflow (Claude, Copilot)</span></div>
+<div class="skillline"><span class="lbl">Languages &amp; engineering</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">NoSQL</span><span class="chip">Git</span><span class="chip">Jenkins · CI/CD</span><span class="chip">Jira</span><span class="chip">SDLC</span></div>
+<div class="skillline"><span class="lbl">ML &amp; data</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip">Hugging Face</span><span class="chip">OpenCV</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">Predictive modeling</span></div>
+<div class="skillline"><span class="lbl">AI agents &amp; LLMs</span><span class="chip">AI agents</span><span class="chip">LLM apps</span><span class="chip">Prompt engineering</span><span class="chip">RAG</span><span class="chip">Function calling</span><span class="chip">LLM evaluation</span><span class="chip">Anthropic API</span><span class="chip">Structured outputs (zod)</span><span class="chip">Generative AI</span></div>
+<div class="skillline"><span class="lbl">Analytics &amp; cloud</span><span class="chip">Tableau</span><span class="chip">Excel</span><span class="chip">Jupyter</span><span class="chip">Azure</span><span class="chip">Databricks</span><span class="chip">Claude</span><span class="chip">GitHub Copilot</span><span class="chip">NLP</span></div>
 </section>
 
 <section id="edu" class="reveal">
@@ -308,7 +309,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.c
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 // stat counters
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const b=e.target,end=+b.dataset.count;let n=0;const st=setInterval(()=>{n+=Math.ceil(end/28);if(n>=end){n=end;clearInterval(st)}b.textContent=n+(b.dataset.suffix||'+')},40)}),{threshold:.6});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const b=e.target,end=+b.dataset.count;let n=0;const st=setInterval(()=>{n+=Math.ceil(end/28);if(n>=end){n=end;clearInterval(st)}b.textContent=n+(b.dataset.suffix!==undefined?b.dataset.suffix:'+')},40)}),{threshold:.6});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
 // active nav
