@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anisha Sah — Data, ML & Software Engineer</title>
-<meta name="description" content="Portfolio of Anisha Sah — MSBA at UW Seattle, ex-Oracle software engineer, data analyst and ML builder.">
+<title>Anisha Sah — Data, ML &amp; Software Engineer</title>
+<meta name="description" content="Anisha Sah — software engineer turned data and analytics builder. Two years of core banking at Oracle, MS Business Analytics at UW Foster.">
 <style>
 :root{
   --bg:#05060f; --bg2:#0a0c1d; --panel:rgba(255,255,255,.045); --line:rgba(255,255,255,.09);
@@ -102,140 +102,190 @@ h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin-bottom:8px}
 footer{padding:34px 6vw;text-align:center;color:var(--dim);font-size:.82rem;border-top:1px solid var(--line)}
 footer b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 </style>
+
+<style>
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.shots img{width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.12);display:block}
+@media(max-width:800px){.shots{grid-template-columns:1fr}}
+.case-block{color:var(--dim);font-size:.95rem;margin:12px 0}
+.case-block b{color:var(--txt);font-weight:700}
+.card-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:12px}
+.card-head h3{font-size:1.25rem;margin-bottom:2px}
+.meta{color:var(--dim);font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase}
+.mono-badge{flex:0 0 auto;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;background:linear-gradient(135deg,rgba(124,77,255,.25),rgba(0,229,255,.18));border:1px solid rgba(124,77,255,.5);background-clip:padding-box}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{display:inline-block;background:rgba(124,77,255,.14);border:1px solid rgba(124,77,255,.4);color:#cdb9ff;padding:6px 14px;border-radius:999px;font-size:.78rem;transition:.2s}
+.orb-bullets{color:var(--dim);font-size:.95rem;padding-left:20px;margin:8px 0 4px}
+.orb-bullets li{margin-bottom:8px}
+.orb-bullets b{color:var(--txt);font-weight:700}
+.links{display:flex;gap:26px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none}}
+.badge{display:inline-block;border:1px solid rgba(0,229,255,.4);color:var(--neon2);font-size:.75rem;letter-spacing:2px;padding:7px 16px;border-radius:999px;margin-bottom:26px}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap}
+.hero-inner{padding:0 6vw}
+.lead{color:var(--dim);max-width:640px;margin-bottom:22px}
+.jz{border-color:rgba(0,229,255,.35)}
+.tl{display:grid;gap:22px}
+.tl-row{display:grid;grid-template-columns:230px 1fr;gap:18px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.08)}
+.tl-when{font-size:.82rem;color:var(--dim);line-height:1.5}
+.tl-when b{color:var(--txt);display:block;font-size:.98rem}
+@media(max-width:700px){.tl-row{grid-template-columns:1fr;gap:6px}}
+.statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.statgrid .stat{padding:14px 16px}
+.statgrid .stat b{font-size:1.4rem}
+@media(max-width:700px){.statgrid{grid-template-columns:repeat(2,1fr)}}
+.skillline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.skillline .lbl{flex:0 0 170px;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;color:var(--neon3)}
+@media(max-width:700px){.skillline .lbl{flex-basis:100%}}
+.edu-line{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07);color:var(--dim);font-size:.95rem}
+.edu-line:last-child{border-bottom:none}
+.edu-line b{color:var(--txt)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.contact-item{display:block;text-decoration:none;color:var(--txt);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;transition:.25s}
+.contact-item span{color:var(--dim);font-size:.75rem;letter-spacing:1.5px;text-transform:uppercase}
+.contact-item b{display:block;font-size:1rem;margin-top:6px}
+.contact-item:hover{border-color:var(--neon2);transform:translateY(-3px);box-shadow:0 0 18px rgba(0,229,255,.2)}
+.card.slim{padding:20px}
+.card.slim h3{font-size:1.08rem;margin-bottom:6px}
+</style>
+
 </head>
 <body>
-<div class="aurora"><div class="blob"></div><div class="blob"></div><div class="blob"></div></div>
-<canvas id="stars"></canvas>
-<div id="glow"></div>
-
+<canvas id="stars"></canvas><div id="glow"></div>
 <nav>
-  <div class="logo">anisha<span>.sah</span></div>
-  <ul>
-    <li><a href="#about" class="active">About</a></li>
-    <li><a href="#work">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#edu">Education</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
+<a class="logo" href="#top">anisha<b>.sah</b></a>
+<div class="links">
+<a href="#work">WORK</a><a href="#experience">EXPERIENCE</a><a href="#projects">PROJECTS</a><a href="#skills">SKILLS</a><a href="#edu">EDUCATION</a><a href="#contact">CONTACT</a>
+</div>
 </nav>
-
 <header class="hero" id="top">
-  <span class="kicker">● Open to 2027 new-grad roles</span>
-  <h1>Hi, I'm <span class="grad">Anisha Sah</span>.<br>I turn data into <span id="typed"></span></h1>
-  <p class="lead">Software engineer turned data &amp; analytics builder. Two years shipping core banking at Oracle, now finishing my M.S. in Business Analytics at the University of Washington. I like the messy middle where ML, engineering and business decisions meet.</p>
-  <div class="cta">
-    <a class="btn primary" href="mailto:anishasah02@gmail.com">Get in touch</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/anisha-sah-b5a823224/" target="_blank">LinkedIn ↗</a>
-    <a class="btn ghost" href="https://github.com/Anishasah" target="_blank">GitHub ↗</a>
-  </div>
-  <div class="stats">
-    <div class="stat"><b data-count="2">0</b><span>yrs at Oracle</span></div>
-    <div class="stat"><b data-count="20">0</b><span>banking features shipped</span></div>
-    <div class="stat"><b data-count="25">0</b><span>% faster transactions</span></div>
-    <div class="stat"><b data-count="92">0</b><span>% facial recognition accuracy</span></div>
-  </div>
+<div class="hero-inner">
+<div class="badge">● OPEN TO 2027 NEW-GRAD ROLES</div>
+<h1>Hi, I'm <span class="grad">Anisha Sah</span>.<br>I turn data into <span id="typed"></span></h1>
+<p class="sub">Software engineer turned data &amp; analytics builder. Two years shipping core banking at Oracle, now finishing my M.S. in Business Analytics at the University of Washington. I like the messy middle where ML, engineering and business decisions meet.</p>
+<div class="cta-row">
+<a class="btn primary" href="mailto:anishasah02@gmail.com">Get in touch</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/anisha-sah-b5a823224" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a class="btn ghost" href="https://github.com/Anishasah" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+</div>
 </header>
+<main>
+<section id="work" class="reveal">
+<div class="kicker">01 · Featured work</div>
+<h2>The two things I'd walk a recruiter through</h2>
+<p class="lead">My master's capstone, live in production, and the two years of core banking behind it.</p>
 
-<section id="about" class="reveal">
-  <span class="kicker">01 · About</span>
-  <h2>The short version</h2>
-  <p class="sub">I'm a data-fluent engineer: I write the code, model the data, and care about what the business actually does with it.</p>
-  <div class="grid g3">
-    <div class="card"><span class="tag">Where I've been</span><p style="margin-top:8px;color:var(--dim)">~2 years as a software engineer on the Oracle Banking Platform in Mumbai, shipping Java services, APIs and test automation for a leading Australian bank. Before that: ML research at IIM Ahmedabad, data science at BDB.ai, computer vision at Reliance Jio.</p></div>
-    <div class="card"><span class="tag">Where I am</span><p style="margin-top:8px;color:var(--dim)">M.S. in Business Analytics at UW Foster (June 2027, 3.63 GPA), on a B.Tech in Computer Engineering with Honors in Data Science. Team lead of my mentorship cohort, part-time with UW Housing &amp; Food Services.</p></div>
-    <div class="card"><span class="tag">Where I'm going</span><p style="margin-top:8px;color:var(--dim)">New-grad roles for 2027: data analyst, business analyst, ML engineer, software engineer, consultant. Open across the USA, remote or onsite, F1 / OPT / STEM OPT with H-1B sponsorship.</p></div>
-  </div>
+<article class="card jz">
+<div class="card-head">
+<span class="mono-badge">JZ</span>
+<div>
+<h3>Jobzilla — career intelligence for international MSBA students</h3>
+<p class="meta">Team of five · my master's capstone at UW Foster</p>
+</div>
+<a class="btn primary" href="https://jobzilla-msba.vercel.app/" target="_blank" rel="noopener">Try it live ↗</a>
+</div>
+<div class="shots">
+<img src="images/jz-hero.jpg" alt="Jobzilla match card showing a score of 84 with the reasons behind it" loading="lazy">
+<img src="images/jz-labels.jpg" alt="Jobzilla stat strip where every number is labeled verified, estimate or AI insight" loading="lazy">
+<img src="images/jz-sponsor.jpg" alt="Jobzilla sponsorship check quoting the exact posting sentence next to USCIS H-1B filings" loading="lazy">
+</div>
+<p class="case-block"><b>The problem.</b> International students on OPT don't have room for wasted applications. In one of our tests, a made-up marketing-analytics student looked at 120 real postings and only 7 were worth applying to. The rest were too senior, closed to her visa, the wrong role, or the wrong city.</p>
+<p class="case-block"><b>What we built.</b> A web app that reads live analytics jobs from employers' own boards (Greenhouse, Lever, Ashby), scores each one out of 100 with the reasons written out, quotes the sponsorship sentence from the posting, and shows the employer's H-1B history from USCIS data. As of December 14: <b>6,674 live roles across 266 employers</b>, with H-1B records for <b>113,993 employers</b>. There is also Ask Jobzilla, a research agent that picks from 16 tools over our database to answer questions like "which sponsors hire in WA?"</p>
+<p class="case-block"><b>The design choice I like most.</b> Plain rules handle the hard facts — visa wording, clearance, years required — and the model only handles meaning. It can lower a score but never raise one; if it fails, the page just shows the rules result. Every number on the page is labeled verified, estimate, or AI insight, so a fact is never mixed up with a guess.</p>
+<p class="case-block"><b>A bug that taught me something.</b> A 7-year test student was seeing Director roles as strong matches, because "Director" set the level but the 10+ years in the posting was never compared with her experience. We fixed it so years asked always beat the title, added a test, and re-ran all 5,451 stored postings: good or strong matches for that student dropped from 115 to 3.</p>
+<p class="case-block"><b>How we tested it.</b> We froze the code, saved each system's top picks before any labels existed, then had independent readers label the 120 postings. Plain rules kept the top 5 safe but missed all 7 good roles; a single prompt to an AI model found some good roles but put roles needing 5+ years in its top 5 every run. That's why it ended up as a hybrid. One synthetic student, so it's a signal rather than proof.</p>
+<p class="case-block"><b>Built with.</b> Next.js, React, TypeScript, Tailwind, Turso (libSQL) with Drizzle, Vercel, and the Anthropic API with zod-validated outputs. Hosting is on free tiers and the AI is capped at $20 a month.</p>
+<p class="case-block"><b>What I'd do next.</b> Employers on Workday boards (Amazon, Microsoft) aren't covered yet. The next step is letting the model rank only inside the rules' safe set, then testing on a fresh student profile.</p>
+<div class="chips"><span>Job matching</span><span>USCIS H-1B data</span><span>Greenhouse · Lever · Ashby</span><span>Research agent</span></div>
+</article>
+
+<article class="card oracle">
+<div class="card-head">
+<span class="mono-badge">OR</span>
+<div>
+<h3>Oracle — Software Engineer, Oracle Banking Platform</h3>
+<p class="meta">Jun 2024 – May 2026 · Mumbai, India</p>
+</div>
+</div>
+<p class="case-block">OBP is the core banking software behind things like collateral, customer records and servicing. I worked on five of its modules for a leading Australian bank.</p>
+<ul class="orb-bullets">
+<li>Made transaction processing <b>25% faster</b> and API responses <b>15% faster</b> by reworking the Java processing logic.</li>
+<li>Wrote <b>100+ JUnit tests</b>, including concurrent-access cases. Coverage went up 30% and defects reaching production dropped 40%.</li>
+<li>Led the move from Eclipse to VS Code and built small automation tools, so setting up a dev environment took <b>70% less effort</b>.</li>
+<li>Shipped <b>20+ enhancements</b> and fixes across the modules and cut recurring issues by 20%.</li>
+</ul>
+<div class="statgrid">
+<div class="stat"><b data-count="2" data-suffix="+">2+</b><span>yrs at Oracle</span></div>
+<div class="stat"><b data-count="20" data-suffix="+">20+</b><span>features shipped</span></div>
+<div class="stat"><b data-count="25" data-suffix="%">25%</b><span>faster transactions</span></div>
+<div class="stat"><b data-count="70" data-suffix="%">70%</b><span>less setup effort</span></div>
+</div>
+</article>
 </section>
 
-<section id="work" class="reveal">
-  <span class="kicker">02 · Experience</span>
-  <h2>What I've shipped</h2>
-  <p class="sub">Highlights that survived the edit. Numbers are from my own delivery.</p>
-  <div class="tl">
-    <div class="tl-item card">
-      <h3>Oracle — Software Engineer, Oracle Banking Platform</h3>
-      <div class="when">Jun 2024 – May 2026 · Mumbai, India</div>
-      <ul>
-        <li>Delivered <b>20+ feature enhancements and defect fixes</b> across 5 core banking modules, cutting recurring issues 20% with production stability intact.</li>
-        <li>Built Java business logic, APIs and workflows — transaction processing <b>25% faster</b>, API responses <b>15% faster</b>.</li>
-        <li>Wrote <b>100+ JUnit test cases</b>; coverage up 30%, production-escaping defects down 40%.</li>
-        <li>Led the Eclipse → VS Code migration with automation utilities, cutting developer setup effort <b>70%</b>.</li>
-        <li>Hardened concurrent transaction handling (+30% capacity) and payload validation across collateral, party and servicing modules.</li>
-      </ul>
-    </div>
-    <div class="tl-item card">
-      <h3>BDB.ai — Data Science Intern</h3>
-      <div class="when">Jan 2024 – Apr 2024 · Bangalore, India</div>
-      <ul>
-        <li>Built a dashboard platform for a US healthcare client integrating <b>10,000+ records</b> for financial reporting.</li>
-        <li>Developed regression &amp; time-series forecasting for revenue, expenses and cash flow; deployed into production ETL pipelines.</li>
-      </ul>
-    </div>
-    <div class="tl-item card">
-      <h3>IIM Ahmedabad — Machine Learning Research Intern</h3>
-      <div class="when">Jun 2023 – Jul 2023 · Remote</div>
-      <ul>
-        <li>Multimodal video analytics on <b>5,000+ videos</b> and 100,000+ metadata records via the YouTube API: sentiment analysis, feature extraction, statistical insight generation that fed content-strategy recommendations.</li>
-      </ul>
-    </div>
-    <div class="tl-item card">
-      <h3>Reliance Jio — Data Analyst Intern</h3>
-      <div class="when">Jun 2022 – Aug 2022 · Mumbai, India</div>
-      <ul>
-        <li>Real-time facial recognition system (Python, OpenCV, CNNs, DeepFace) at <b>92%+ accuracy</b> over 10,000+ samples for identity verification and fraud detection.</li>
-        <li>SIM-fraud pattern analysis across 50,000+ records, correlating 5+ data sources for real-time anomaly detection.</li>
-      </ul>
-    </div>
-  </div>
+<section id="experience" class="reveal">
+<div class="kicker">02 · Experience</div>
+<h2>Where I've been</h2>
+<div class="tl">
+<div class="tl-row"><div class="tl-when"><b>Oracle</b>Jun 2024 – May 2026 · Mumbai</div><div>Software Engineer on the Oracle Banking Platform — featured above. The short version: transactions 25% faster, 20+ features shipped, led the VS Code migration.</div></div>
+<div class="tl-row"><div class="tl-when"><b>BDB.ai</b>Jan 2024 – Apr 2024 · Bangalore</div><div>Data Science Intern. Built a dashboard platform for a US healthcare client integrating 10,000+ records for financial reporting; regression and time-series forecasting for revenue, expenses and cash flow, deployed into production ETL pipelines.</div></div>
+<div class="tl-row"><div class="tl-when"><b>IIM Ahmedabad</b>Jun 2023 – Jul 2023 · Mumbai</div><div>Machine Learning Research Intern. Multimodal video analytics on 5,000+ videos and 100,000+ metadata records via the YouTube API: sentiment analysis, feature extraction and statistical insights that fed content-strategy recommendations.</div></div>
+<div class="tl-row"><div class="tl-when"><b>Reliance Jio</b>Jun 2022 – Aug 2022 · Mumbai</div><div>Data Analyst. Real-time facial recognition system (Python, OpenCV, CNNs, DeepFace) at 92%+ accuracy over 10,000+ samples for identity verification and fraud detection; SIM-fraud pattern analysis across 50,000+ records.</div></div>
+</div>
 </section>
 
 <section id="projects" class="reveal">
-  <span class="kicker">03 · Projects</span>
-  <h2>Things I built because I wanted to</h2>
-  <p class="sub">Full-stack and ML builds outside the day job.</p>
-  <div class="grid g2">
-    <div class="card proj"><div class="top"><span class="mono">JZ</span></div><h3>Jobzilla — Career intelligence for MSBA students</h3><p>A live web platform (my master's project) that reads analytics jobs straight from employers' own boards, scores each one against your profile with the reasons shown, and checks sponsorship wording plus each employer's H-1B record from USCIS data. Skill-gap plans, career paths from real MSBA alumni, application tracker and a labeled research agent: verified facts, estimates and AI insight are never mixed up. Built for international students deciding what's worth applying to.</p><div style="margin-top:14px"><span class="chip">Live product</span><span class="chip">Job matching</span><span class="chip">USCIS H-1B data</span><span class="chip">Greenhouse · Lever · Ashby</span><span class="chip">Research agent</span></div><div style="margin-top:16px"><a class="btn primary" style="padding:9px 20px;font-size:.85rem" href="https://jobzilla-msba.vercel.app/" target="_blank">Try it live ↗</a></div></div><div class="card proj"><div class="top"><span class="mono">RB</span></div><h3>Rialto — Personalised Banking System</h3><p>A banking platform that shows financial providers where each customer sits in their journey, surfaces the right product, and feeds it all into ML models for "next best action" predictions.</p><div style="margin-top:14px"><span class="chip">Machine Learning</span><span class="chip">Banking</span><span class="chip">Product Analytics</span></div></div>
-    <div class="card proj"><div class="top"><span class="mono">OC</span></div><h3>Options Chain Analytics Platform</h3><p>Real-time options chain web app in React, Node.js and Socket.io streaming live market data over TCP/IP for stocks, indices and commodities. Black-Scholes implied volatility for pricing and risk, interactive filtering, ITM/OTM highlighting. <b>3rd place, Edelweiss Global Markets Hackathon.</b></p><div style="margin-top:14px"><span class="chip">ReactJS</span><span class="chip">Node.js</span><span class="chip">Socket.io</span><span class="chip">Black-Scholes</span></div></div>
-  </div>
+<div class="kicker">03 · Other projects</div>
+<h2>Things I built because I wanted to</h2>
+<article class="card">
+<div class="card-head">
+<span class="mono-badge">OC</span>
+<div>
+<h3>Options Chain Analytics Platform</h3>
+<p class="meta">3rd place, Edelweiss Global Markets Hackathon</p>
+</div>
+</div>
+<p>Real-time options chain web app in React, Node.js and Socket.io streaming live market data over TCP/IP for stocks, indices and commodities. Black-Scholes implied volatility for pricing and risk, interactive filtering, ITM/OTM highlighting.</p>
+<div class="chips"><span>React</span><span>Node.js</span><span>Socket.io</span><span>Black-Scholes</span></div>
+</article>
+<article class="card slim">
+<h3>Rialto — Personalised Banking System</h3>
+<p>A banking prototype that maps where each customer sits in their journey, surfaces the right product, and feeds it into ML models for next-best-action predictions.</p>
+<div class="chips"><span>Machine learning</span><span>Banking</span><span>Product analytics</span></div>
+</article>
 </section>
 
 <section id="skills" class="reveal">
-  <span class="kicker">04 · Skills</span>
-  <h2>The toolbox</h2>
-  <div class="grid g2">
-    <div class="card"><span class="tag">Languages &amp; Platforms</span><div style="margin-top:12px"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">NoSQL</span><span class="chip">Git</span><span class="chip">Jira</span><span class="chip">Jenkins</span><span class="chip">Tableau</span><span class="chip">Jupyter</span><span class="chip">Excel</span></div></div>
-    <div class="card"><span class="tag">ML &amp; Data</span><div style="margin-top:12px"><span class="chip">TensorFlow</span><span class="chip">Hugging Face</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip">OpenCV</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span></div></div>
-    <div class="card"><span class="tag">Domain</span><div style="margin-top:12px"><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Generative AI</span><span class="chip">RAG</span><span class="chip">NLP</span><span class="chip">Prompt Engineering</span><span class="chip">LLMs</span><span class="chip">Cloud</span><span class="chip">Predictive Modeling</span><span class="chip">SDLC</span></div></div>
-    <div class="card"><span class="tag">AI-assisted workflow</span><div style="margin-top:12px"><span class="chip">Claude</span><span class="chip">GitHub Copilot</span><span class="chip">ChatGPT</span><span class="chip">AI-assisted coding &amp; debugging</span></div></div>
-  </div>
+<div class="kicker">04 · Skills</div>
+<h2>The toolbox</h2>
+<div class="skillline"><span class="lbl">Languages &amp; tools</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">NoSQL</span><span class="chip">Git</span><span class="chip">Jira</span><span class="chip">Jenkins</span><span class="chip">Tableau</span><span class="chip">Jupyter</span><span class="chip">Excel</span></div>
+<div class="skillline"><span class="lbl">ML &amp; data</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip">Hugging Face</span><span class="chip">OpenCV</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span></div>
+<div class="skillline"><span class="lbl">Focus areas</span><span class="chip">ML &amp; deep learning</span><span class="chip">Generative AI · RAG</span><span class="chip">NLP · LLMs</span><span class="chip">Predictive modeling</span><span class="chip">SDLC</span><span class="chip">AI-assisted workflow (Claude, Copilot)</span></div>
 </section>
 
 <section id="edu" class="reveal">
-  <span class="kicker">05 · Education &amp; honors</span>
-  <h2>Credentials</h2>
-  <div class="grid g2">
-    <div class="card"><span class="tag">2026 – 2027 · Seattle, WA</span><h3 style="margin:8px 0">M.S. Business Analytics — University of Washington</h3><p style="color:var(--dim);font-size:.92rem">GPA 3.63/4 · ML &amp; AI, Data Management &amp; SQL, Customer Analytics, Probability &amp; Statistics, Supply Chain, Competitive Strategy.</p></div>
-    <div class="card"><span class="tag">2020 – 2024 · Mumbai, India</span><h3 style="margin:8px 0">B.Tech Computer Engineering, Hons. Data Science — K.J. Somaiya</h3><p style="color:var(--dim);font-size:.92rem">GPA 9.3/10 · AI, Data Science, Reinforcement Learning, DSA, Cloud Computing, Software Engineering.</p></div>
-    <div class="card"><span class="tag">Certifications</span><div style="margin-top:12px"><span class="chip">Azure Fundamentals (AZ-900)</span><span class="chip">Databricks GenAI Fundamentals</span><span class="chip">OCI Generative AI Certified</span><span class="chip">UIUC Business Analytics x2</span></div></div>
-    <div class="card"><span class="tag">Awards</span><div style="margin-top:12px"><span class="chip">🥉 Edelweiss Global Markets Hackathon — 3rd</span><span class="chip">NSTSE national 2nd rank (school)</span><span class="chip">Top-100/1000 Science · Maths · Cyber Olympiads</span></div></div>
-  </div>
+<div class="kicker">05 · Education &amp; awards</div>
+<h2>Credentials</h2>
+<div class="edu-line"><b>M.S. Business Analytics — University of Washington</b> <span>· 2026–2027 · Seattle, WA · GPA 3.63/4 · ML &amp; AI, Data Management &amp; SQL, Customer Analytics, Probability &amp; Statistics, Supply Chain, Competitive Strategy</span></div>
+<div class="edu-line"><b>B.Tech Computer Engineering, Honors in Data Science — K.J. Somaiya</b> <span>· 2020–2024 · Mumbai, India · GPA 9.3/10 · AI, Data Science, Reinforcement Learning, DSA, Cloud Computing, Software Engineering</span></div>
+<div class="edu-line"><b>Certifications</b> <span>· Azure Fundamentals (AZ-900) · Databricks GenAI Fundamentals · OCI Generative AI Certified · UIUC Business Analytics ×2</span></div>
+<div class="edu-line"><b>Awards</b> <span>· Edelweiss Global Markets Hackathon, 3rd place · NSTSE national 2nd rank (school) · Top-100 in Science, Maths and Cyber Olympiads</span></div>
 </section>
 
 <section id="contact" class="reveal">
-  <span class="kicker">06 · Contact</span>
-  <h2>Let's build something</h2>
-  <p class="sub">Recruiting for a 2027 new-grad role, or just want to talk data and banking tech? My inbox is open.</p>
-  <div class="contact-cards">
-    <a class="card" href="mailto:anishasah02@gmail.com"><span class="tag">Email</span><p style="margin-top:8px">anishasah02@gmail.com</p></a>
-    <a class="card" href="https://www.linkedin.com/in/anisha-sah-b5a823224/" target="_blank"><span class="tag">LinkedIn</span><p style="margin-top:8px">in/anisha-sah</p></a>
-    <a class="card" href="https://github.com/Anishasah" target="_blank"><span class="tag">GitHub</span><p style="margin-top:8px">github.com/Anishasah</p></a>
-    <a class="card" href="tel:+14255329860"><span class="tag">Phone</span><p style="margin-top:8px">+1 (425) 532-9860</p></a>
-  </div>
+<div class="kicker">06 · Contact</div>
+<h2>Let's build something</h2>
+<p class="lead">Recruiting for a 2027 new-grad role, or just want to talk data and banking tech? My inbox is open.</p>
+<div class="contact-grid">
+<a class="contact-item" href="mailto:anishasah02@gmail.com"><span>Email</span><b>anishasah02@gmail.com</b></a>
+<a class="contact-item" href="https://www.linkedin.com/in/anisha-sah-b5a823224" target="_blank" rel="noopener"><span>LinkedIn</span><b>in/anisha-sah</b></a>
+<a class="contact-item" href="https://github.com/Anishasah" target="_blank" rel="noopener"><span>GitHub</span><b>github.com/Anishasah</b></a>
+<a class="contact-item" href="tel:+14255329860"><span>Phone</span><b>+1 (425) 532-9860</b></a>
+</div>
 </section>
-
-<footer>Made with ♥ by <b>Fo</b> for Anisha Sah · Seattle, WA · 2026</footer>
-
+</main>
+<footer>© 2026 Anisha Sah · Seattle, WA</footer>
 <script>
 // starfield particles
 const cv=document.getElementById('stars'),ctx=cv.getContext('2d');let pts=[];
@@ -258,7 +308,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.c
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 // stat counters
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const b=e.target,end=+b.dataset.count;let n=0;const st=setInterval(()=>{n+=Math.ceil(end/28);if(n>=end){n=end;clearInterval(st)}b.textContent=n+'+'},40)}),{threshold:.6});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const b=e.target,end=+b.dataset.count;let n=0;const st=setInterval(()=>{n+=Math.ceil(end/28);if(n>=end){n=end;clearInterval(st)}b.textContent=n+(b.dataset.suffix||'+')},40)}),{threshold:.6});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
 // active nav
